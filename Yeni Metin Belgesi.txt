@@ -14,7 +14,8 @@ HISSEPLUS_API_KEY = "https://webapi.hisseplus.com/api/v1"
 WHITELIST = [
     1359017568  # kendi telegram user id
 ]
-
+ githup token 
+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
 
 https://api.telegram.org/8513083731:AAE764TpAU2l4qEsK5JWG4CnVmjEgxI3stg/deleteWebhook
 
