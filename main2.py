@@ -2,7 +2,6 @@ import logging
 import yfinance as yf
 import pandas as pd
 import asyncio
-import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 from ta.momentum import RSIIndicator, StochasticOscillator
@@ -20,7 +19,7 @@ GUCLU_ESIK = 55
 INDIKATOR_SAYISI = 8
 PUAN = 100 / INDIKATOR_SAYISI
 
-TOKEN = os.getenv("BOT_TOKEN")
+
 
 
 
