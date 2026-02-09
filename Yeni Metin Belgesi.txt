@@ -1,0 +1,32 @@
+🔍 Sunulan Veriler
+✔️ AKD (Alıcı Kurum Dağılımı)
+✔️ Anlık Derinlik Verileri
+✔️ Takas Dağılımı
+✔️ Fiyat & Değişim Bilgileri
+
+🌐 API Erişimi
+Base URL: https://webapi.hisseplus.com/api/v1
+https://ytuncel.github.io/borsa-app/
+  BOT_TOKEN = "8513083731:AAE764TpAU2l4qEsK5JWG4CnVmjEgxI3stg"
+
+HISSEPLUS_API_KEY = "https://webapi.hisseplus.com/api/v1"
+
+WHITELIST = [
+    1359017568  # kendi telegram user id
+]
+
+
+https://api.telegram.org/8513083731:AAE764TpAU2l4qEsK5JWG4CnVmjEgxI3stg/deleteWebhook
+
+python main2.py
+
+venv\Scripts\activate
+
+python bot2.py
+ngrok http 5000
+
+ngrok config add-authtoken 39FIkBtWOUY13JFdWmWaqz0TudF_5MifUa19qLVvr7JfVKBCE
+
+https://melodramatically-nonumbilical-sonya.ngrok-free.dev -> http://localhost:5000
+
+Session Status                online                                                                                    Account                       ytuncel2007@gmail.com (Plan: Free)                                                        Version                       3.36.0                                                                                    Region                        Europe (eu)                                                                               Latency                       49ms                                                                                      Web Interface                 http://127.0.0.1:4040                                                                     Forwarding                    https://melodramatically-nonumbilical-sonya.ngrok-free.dev -> http://localhost:5000                                                                                                                               Connections                   ttl     opn     rt1     rt5     p50     p90                                                                             0       0       0.00    0.00    0.00    0.00 
